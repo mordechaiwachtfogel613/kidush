@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Round } from './pages';
 
 /* Paste a form service URL here (for example a Formspree endpoint) to start receiving submissions. */
 const FORM_ENDPOINT = '';
@@ -51,6 +52,7 @@ export function Register({ topic }: { topic: string }) {
         </nav>
 
         {tab === 'join' && <form className="kid-form" onSubmit={send}>
+            <Round k="ic-candles" />
             <h1>Join Kiddush in Williamsburg</h1>
             <p>Reserve your spot for our upcoming Shabbaton or weekly classes.</p>
             <input type="hidden" name="form" value="Individual Registration" />
@@ -67,6 +69,7 @@ export function Register({ topic }: { topic: string }) {
         </form>}
 
         {tab === 'org' && <form className="kid-form" onSubmit={send}>
+            <Round k="ic-mic" />
             <h1>Partner With Kiddush</h1>
             <p>Bring Rabbi Sholom Landau, Mordechai Wachtfogel, or a custom Shabbaton experience to your community.</p>
             <input type="hidden" name="form" value="Organizational & Campus Partnerships" />
@@ -83,6 +86,7 @@ export function Register({ topic }: { topic: string }) {
         </form>}
 
         {tab === 'sponsor' && <form className="kid-form" onSubmit={send}>
+            <Round k="ic-lamp" />
             <h1>Support Kiddush</h1>
             <p>Connect with our team to sponsor a Shabbaton, class, or campus initiative.</p>
             <input type="hidden" name="form" value="Sponsorship & Donor Inquiry" />
