@@ -30,12 +30,11 @@ export function Hero() {
             </svg>)}
         </div></div>
         <div className="kid-hero-copy">
-            <p className="kid-label">WILLIAMSBURG, BROOKLYN</p>
-            <h1 id="kid-title">Where Ancient Hasidic Wisdom Meets Modern Self-Discovery.</h1>
-            <p className="kid-hero-sub">Soulful, intellectually driven Shabbatons, weekly classes, and personal growth experiences in Brooklyn for young Jewish adults (ages 18–25)—and turnkey programming for partner organizations nationwide.</p>
+            <p className="kid-label">Shabbatons · Classes · Self-Discovery</p>
+            <h1 id="kid-title">Where Chasidic Wisdom Meets Modern Self-Discovery.</h1>
+            <p className="kid-hero-sub">Soulful, intellectually driven Shabbatons, weekly classes, and personal growth experiences in Brooklyn for young Jewish adults and turnkey programming for partner organizations nationwide.</p>
             <div className="kid-actions">
                 <a className="kid-btn" href="#/register/shabbaton">Join the Inaugural Shabbaton</a>
-                <a className="kid-btn kid-btn-ghost" href="#/organizations">Partner With Us (For Organizations)</a>
             </div>
         </div>
         <div className="kid-scene"><img src={block} alt="" className="kid-art kid-art-block" />

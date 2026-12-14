@@ -41,7 +41,7 @@ const Circles = ({ items }: { items: [ArtName, string, string][] }) =>
         </div>)}
     </div>;
 
-const RIBBON: [string, string][] = [['challah', 'Soulful meals'], ['talk', 'Deep intellectual dialogue'], ['path', 'Guided self-discovery sessions'], ['candles', 'Authentic Hasidic warmth'], ['note', 'Niggunim'], ['deck', 'The Kiddush Deck']];
+const RIBBON: [string, string][] = [['challah', 'Soulful meals'], ['talk', 'Deep intellectual dialogue'], ['path', 'Guided self-discovery sessions'], ['candles', 'Authentic Chasidic warmth'], ['note', 'Niggunim'], ['deck', 'The Kiddush Deck']];
 
 export function Home({ paused, onPause }: { paused: boolean, onPause: () => void }) {
     const label = paused ? 'Play animation' : 'Pause animation';
@@ -59,7 +59,7 @@ export function Home({ paused, onPause }: { paused: boolean, onPause: () => void
         <section className="kid-sec">
             <p className="kid-label">Soulful Depth. Intellectual Clarity.</p>
             <h2>Real Questions. Unfiltered Wisdom.</h2>
-            <p className="kid-lead">Young adults today aren't looking for clichés or superficial answers. Rooted in the spiritual legacy of Ribnitz, Kiddush brings together two distinct worlds: the raw, authentic Hasidic depth of Rabbi Sholom Landau and the cutting-edge intersection of AI, psychology, and Torah led by Mordechai Wachtfogel.</p>
+            <p className="kid-lead">Young adults today aren't looking for clichés or superficial answers. Rooted in the spiritual legacy of Ribnitz, Kiddush brings together two distinct worlds: the raw, authentic Chasidic depth of Rabbi Sholom Landau and the cutting-edge intersection of AI, psychology, and Torah led by Mordechai Wachtfogel.</p>
             <p className="kid-lead">Whether you are a student searching for genuine meaning or an organization looking to inspire your community, Kiddush creates spaces where ancient Kabbalistic truth meets modern human psychology.</p>
             <Scene k="scene-worlds" className="kx-reveal" label="Drawing: an open sefer, ancient Kabbalistic truth, with Rabbi Sholom Landau, joined to a laptop showing a mind, modern human psychology, with Mordechai Wachtfogel." />
         </section>
@@ -70,8 +70,8 @@ export function Home({ paused, onPause }: { paused: boolean, onPause: () => void
             <p className="kid-lead">Join us in Williamsburg for our upcoming launch events—spaces are intentionally kept intimate for deeper connection.</p>
             <div className="kid-products kid-cols3">
                 {([
-                    ['card-shabbat', 'Launching in 2 Weeks • Limited Spots', 'Inaugural Williamsburg Shabbaton', 'An immersive, boutique Shabbat experience in the heart of Williamsburg, Brooklyn with Rabbi Sholom Landau. Expect soulful meals, deep intellectual dialogue, guided self-discovery sessions, and authentic Hasidic warmth—powered by The Kiddush Deck.', 'Reserve Your Spot for Shabbat', 'register/shabbaton'],
-                    ['card-landau', 'Twice Weekly • Williamsburg', 'Bi-Weekly Classes with Rabbi Sholom Landau', 'Go beyond the viral clips. Sit down twice a week with Rabbi Sholom Landau for unfiltered lessons in Hasidic thought, Kabbalah, relationships, and uncovering your soul’s true mission (Shlichus).', 'RSVP for Rabbi Landau\'s Classes', 'register/landau'],
+                    ['card-shabbat', 'Launching in 2 Weeks • Limited Spots', 'Inaugural Williamsburg Shabbaton', 'An immersive, boutique Shabbat experience in the heart of Williamsburg, Brooklyn with Rabbi Sholom Landau. Expect soulful meals, deep intellectual dialogue, guided self-discovery sessions, and authentic Chasidic warmth—powered by The Kiddush Deck.', 'Reserve Your Spot for Shabbat', 'register/shabbaton'],
+                    ['card-landau', 'Twice Weekly • Williamsburg', 'Bi-Weekly Classes with Rabbi Sholom Landau', 'Go beyond the viral clips. Sit down twice a week with Rabbi Sholom Landau for unfiltered lessons in Chasidic thought, Kabbalah, relationships, and uncovering your soul’s true mission (Shlichus).', 'RSVP for Rabbi Landau\'s Classes', 'register/landau'],
                     ['card-ai', 'Weekly Session • Williamsburg', 'AI, Psychology & Torah with Mordechai Wachtfogel', 'What can modern artificial intelligence and behavioral psychology teach us about the Jewish soul? Join Mordechai Wachtfogel for a weekly deep dive into human potential, inner mental blocks, and timeless Torah wisdom.', 'Join the Weekly Session', 'register/ai'],
                 ] as [ArtName, string, string, string, string, string][]).map(([k, badge, title, text, btn, to], i) =>
                     <article key={title} className="kid-product kx-reveal" style={delay(i)}>
@@ -87,8 +87,8 @@ export function Home({ paused, onPause }: { paused: boolean, onPause: () => void
         <section className="kid-sec">
             <h2>A Voice Resonating Across Generations.</h2>
             <div className="kid-circles kid-stats">
-                {([['ic-phone', '400K+', 'Followers', 'Rabbi Sholom Landau’s unfiltered Hasidic teachings reach hundreds of thousands daily across social media.'],
-                  ['ic-paper', 'Featured in', 'The New York Times', 'Recognized for bridging traditional Williamsburg Hasidic life with modern seekers, creators, and thinkers.'],
+                {([['ic-phone', '400K+', 'Followers', 'Rabbi Sholom Landau’s unfiltered Chasidic teachings reach hundreds of thousands daily across social media.'],
+                  ['ic-paper', 'Featured in', 'The New York Times', 'Recognized for bridging traditional Williamsburg Chasidic life with modern seekers, creators, and thinkers.'],
                   ['ic-roots', 'Rooted in', 'Ribnitz', 'Built on a heritage of unconditional love, spiritual intensity, and care for every individual.']] as [ArtName, string, string, string][]).map(([k, big, small, text], i) =>
                     <div key={small} className="kx-reveal" style={delay(i)}>
                         <Round k={k} />
@@ -114,7 +114,7 @@ export function Experiences() {
         <section className="kid-sec kid-gray" id="shabbatons">
             <p className="kid-label">The Williamsburg Shabbatons</p>
             <h2>More Than a Shabbat Meal. A Turning Point.</h2>
-            <p className="kid-lead">Our signature Shabbatons in Williamsburg, Brooklyn are crafted for young Jewish adults (ages 18–25) from secular, traditional, and Modern Orthodox backgrounds who crave substance. Hosted alongside Rabbi Sholom Landau, each Shabbat blends traditional Hasidic melodies (Niggunim) and world-class hospitality with structured, facilitated conversations around identity, purpose, and inner growth.</p>
+            <p className="kid-lead">Our signature Shabbatons in Williamsburg, Brooklyn are crafted for young Jewish adults (ages 18–25) from secular, traditional, and Modern Orthodox backgrounds who crave substance. Hosted alongside Rabbi Sholom Landau, each Shabbat blends traditional Chasidic melodies (Niggunim) and world-class hospitality with structured, facilitated conversations around identity, purpose, and inner growth.</p>
             <Scene k="scene-shabbat" className="kx-reveal" label="Drawing of a Shabbat table: Niggunim above it, world-class hospitality on it, and cards for facilitated conversations." />
             <h3 className="kid-subhead">What to Expect:</h3>
             <Circles items={[['ic-meal', '', 'Intimate Friday night and Shabbat day meals with Rabbi Sholom Landau.'],
@@ -128,7 +128,7 @@ export function Experiences() {
             <div className="kid-products kid-cols2">
                 <article className="kid-product kx-reveal">
                     <div className="kid-product-art"><Pic k="card-landau" /></div>
-                    <h3>Rabbi Sholom Landau — Hasidic Wisdom &amp; Soul Purpose (2x Weekly)</h3>
+                    <h3>Rabbi Sholom Landau — Chasidic Wisdom &amp; Soul Purpose (2x Weekly)</h3>
                     <p>Direct, heartfelt teachings rooted in the Baal Shem Tov, Kabbalah, and the Ribnitzer tradition. Learn how to navigate modern life, build meaningful relationships, and connect with your inner spiritual compass.</p>
                 </article>
                 <article className="kid-product kx-reveal" style={delay(1)}>
@@ -156,13 +156,13 @@ export function Experiences() {
 
 export function Organizations() {
     const menu: [ArtName, string, string, string][] = [
-        ['ic-mic', 'Keynote & Farbrengen with Rabbi Sholom Landau', 'Live talk, Q&A, or intimate Farbrengen at your campus, retreat, or annual event.', 'Finding your soul’s mission, faith in a noisy world, and timeless Hasidic stories that leave a lasting mark.'],
+        ['ic-mic', 'Keynote & Farbrengen with Rabbi Sholom Landau', 'Live talk, Q&A, or intimate Farbrengen at your campus, retreat, or annual event.', 'Finding your soul’s mission, faith in a noisy world, and timeless Chasidic stories that leave a lasting mark.'],
         ['ic-candles', 'Co-Hosted Williamsburg Shabbaton', 'Full weekend hosting in Williamsburg, Brooklyn for your student group or cohort.', 'Immerse your participants in an unforgettable Shabbat with Rabbi Sholom Landau, featuring gourmet Shabbat meals, spiritual atmosphere, and facilitated self-discovery sessions.'],
         ['ic-laptop', 'Interactive Seminar: AI, Psychology & Torah (Led by Mordechai Wachtfogel)', '60–90 minute campus lecture or breakout workshop.', 'How artificial intelligence and modern behavioral science decode human behavior—and how Torah wisdom has mapped the human psyche for millennia.'],
         ['ic-deck', 'Workshop: Jewish Personal Growth & The Kiddush Deck (Led by Mordechai Wachtfogel)', 'Facilitated small-to-medium group workshop.', 'Using The Kiddush Deck and structured Jewish personal development frameworks to help young adults clarify their values, overcome inner blocks, and build deeper peer connections.'],
     ];
     return <>
-        <PageTop eyebrow="FOR KIRUV DIRECTORS, CAMPUS LEADERS & COMMUNITY ORGANIZERS" title="Partner With Kiddush to Inspire the Next Generation." sub="Give your students and young professionals access to one of today’s most compelling Hasidic voices alongside cutting-edge personal growth workshops."
+        <PageTop eyebrow="FOR KIRUV DIRECTORS, CAMPUS LEADERS & COMMUNITY ORGANIZERS" title="Partner With Kiddush to Inspire the Next Generation." sub="Give your students and young professionals access to one of today’s most compelling Chasidic voices alongside cutting-edge personal growth workshops."
             btn={['Schedule a Partnership Call', 'register/org']} link={['Collaboration Menu (4 Ways to Partner)', 'organizations/menu']} art="top-organizations" />
 
         <section className="kid-sec kid-gray">
@@ -212,7 +212,7 @@ export function Leadership() {
                 <article className="kid-person kx-reveal">
                     <div className="kid-who"><Round k="ic-shtender" />
                         <h3>Rabbi Sholom Landau <small>Spiritual Leader &amp; Mentor</small></h3></div>
-                    <p>Raised in a traditional Hasidic family and serving as a Rosh Yeshiva and Dayan in Williamsburg, Rabbi Sholom Landau has become an extraordinary bridge between worlds. What began as candid reflections shared online has grown into a global community of over 400,000 followers on Instagram—attracting entrepreneurs, students, and young seekers from every walk of life, and earning a feature profile in The New York Times. Through Kiddush, Rabbi Landau opens his doors in Brooklyn and travels to communities nationwide to share practical, soul-awakening Hasidic wisdom.</p>
+                    <p>Raised in a traditional Chasidic family and serving as a Rosh Yeshiva and Dayan in Williamsburg, Rabbi Sholom Landau has become an extraordinary bridge between worlds. What began as candid reflections shared online has grown into a global community of over 400,000 followers on Instagram—attracting entrepreneurs, students, and young seekers from every walk of life, and earning a feature profile in The New York Times. Through Kiddush, Rabbi Landau opens his doors in Brooklyn and travels to communities nationwide to share practical, soul-awakening Chasidic wisdom.</p>
                 </article>
                 <article className="kid-person kx-reveal" style={delay(1)}>
                     <div className="kid-who"><Round k="ic-laptop" />
@@ -242,7 +242,7 @@ export function Support() {
             <h2>Sponsorship Opportunities</h2>
             <div className="kid-products kid-cols4 kid-small">
                 {([['ic-candles', 'Shabbaton Table Sponsor', 'Help host young adults for an unforgettable Shabbat experience in Williamsburg.'],
-                  ['ic-calendar', 'Weekly Class Sponsor', 'Dedicate a week of Torah, Hasidic wisdom, and AI & Psychology classes in Brooklyn.'],
+                  ['ic-calendar', 'Weekly Class Sponsor', 'Dedicate a week of Torah, Chasidic wisdom, and AI & Psychology classes in Brooklyn.'],
                   ['ic-map', 'Campus Outreach & Deck Sponsor', 'Sponsor a visiting workshop or a print run of The Kiddush Deck for campus organizations.'],
                   ['ic-pillar', 'Founding Pillar', 'Partner with us at the ground level to scale Kiddush’s reach across North America.']] as [ArtName, string, string][]).map(([k, title, text], i) =>
                     <article key={title} className="kid-product kx-reveal" style={delay(i)}>
