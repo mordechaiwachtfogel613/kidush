@@ -45,7 +45,7 @@ export function Register({ topic }: { topic: string }) {
         </p>
     </>;
 
-    return <section className="kid-sec kid-gray kid-formsec">
+    return <section className="kid-sec kid-formsec">
         <nav className="kid-tabs" aria-label="Forms">
             {TABS.map(([id, label]) => <a key={id} href={'#/register/' + id} aria-current={tab === id ? 'page' : undefined}>{label}</a>)}
         </nav>

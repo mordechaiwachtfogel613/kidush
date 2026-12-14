@@ -47,6 +47,9 @@ export function App() {
         : page === 'register' ? <Register key={part} topic={part} />
         : <Home paused={paused} onPause={() => setPaused(!paused)} />;
 
+    const link = ([slug, label]: string[]) =>
+        <a key={slug} href={'#/' + slug} className={'kid-navlink' + (slug ? '' : ' kid-navhome')} aria-current={slug === page ? 'page' : undefined}>{label}</a>;
+
     return <div className="kid-page" data-paused={paused}>
         <header className="kid-nav">
             <a className="kid-brand" href="#/" aria-label="Kiddush, home">kiddush<i aria-hidden="true">.</i></a>
@@ -55,23 +58,30 @@ export function App() {
                 <span className="kid-sr">Menu</span>
             </button>
             <nav id="kid-menu" className="kid-menu" data-open={menu} aria-label="Main navigation">
-                {NAV.map(([slug, label]) => <a key={slug} href={'#/' + slug} className="kid-navlink" aria-current={slug === page ? 'page' : undefined}>{label}</a>)}
-                <a className="kid-btn kid-btn-small" href="#/register">Register / Partner</a>
+                <div className="kid-menu-left">{NAV.slice(0, 4).map(link)}</div>
+                <div className="kid-menu-right">{NAV.slice(4).map(link)}<a className="kid-btn kid-btn-small" href="#/register">Register / Partner</a></div>
             </nav>
         </header>
         <main>{view}</main>
         <footer className="kid-footer">
-            <p className="kid-footer-tag">Kiddush — Ancient Hasidic Wisdom. Modern Self-Discovery.</p>
-            <p>Based in Williamsburg, Brooklyn. Operating under the spiritual heritage of Ribnitz.</p>
-            <nav aria-label="Quick links">
-                <a href="#/register/shabbaton">Inaugural Shabbaton</a>
-                <a href="#/experiences/classes">Weekly Classes</a>
-                <a href="#/organizations">Partner With Us</a>
-                <a href="#/experiences/deck">The Kiddush Deck</a>
-                <a href="#/support">Support Our Mission</a>
-            </nav>
-            <p>Contact: Williamsburg, Brooklyn, NY</p>
-            <p className="kid-copy">© 2026 Kiddush. All rights reserved.</p>
+            <div className="kid-foot-cols">
+                <nav aria-label="Experiences"><h2>Experiences &amp; Classes</h2>
+                    <a href="#/register/shabbaton">Inaugural Shabbaton</a>
+                    <a href="#/experiences/classes">Weekly Classes</a>
+                    <a href="#/experiences/deck">The Kiddush Deck</a></nav>
+                <nav aria-label="Organizations"><h2>For Organizations</h2>
+                    <a href="#/organizations">Partner With Us</a>
+                    <a href="#/register">Register / Partner</a></nav>
+                <nav aria-label="Support"><h2>Support Kiddush</h2>
+                    <a href="#/support">Support Our Mission</a>
+                    <a href="#/leadership">Leadership &amp; Roots</a></nav>
+                <div><h2>Contact</h2><p>Williamsburg, Brooklyn, NY</p></div>
+            </div>
+            <div className="kid-foot-end">
+                <p className="kid-footer-tag">Kiddush — Ancient Hasidic Wisdom. Modern Self-Discovery.</p>
+                <p>Based in Williamsburg, Brooklyn. Operating under the spiritual heritage of Ribnitz.</p>
+                <p>© 2026 Kiddush. All rights reserved.</p>
+            </div>
         </footer>
     </div>;
 }
