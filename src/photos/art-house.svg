@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#e4e4e4" stroke-width="2">
+    <path d="M26 278V110h86v168M314 278V92h66v186" fill="#fafafa"/>
+    <path d="M42 130h18v26H42zM76 130h18v26H76zM42 176h18v26H42zM76 176h18v26H76zM328 112h14v24h-14zM354 112h14v24h-14zM328 158h14v24h-14zM354 158h14v24h-14z"/>
+    <path d="M42 70q4-14 20-12 6-14 22-10 16 2 16 16 10 0 12 6zM296 48q4-12 18-10 6-10 18-7 12 3 12 13 8 0 10 4z" stroke="none" fill="#f2f2f2"/>
+  </g>
+  <!-- brownstone -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M118 278V56h180v222"/>
+    <path d="M108 40h200v16H108z"/>
+  </g>
+  <path d="M121 60h174v10H121z" fill="#efefef"/>
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M134 128V96q0-12 18-12t18 12v32zM190 128V96q0-12 18-12t18 12v32zM246 128V96q0-12 18-12t18 12v32z"/>
+    <path d="M128 128h48v7h-48zM184 128h48v7h-48zM240 128h48v7h-48z"/>
+    <path d="M134 194v-32q0-12 18-12t18 12v32zM190 194v-32q0-12 18-12t18 12v32z"/>
+    <path d="M128 194h48v7h-48zM184 194h48v7h-48z"/>
+    <path d="M132 260v-36h40v36z"/>
+    <path d="M240 214v-48q0-16 24-16t24 16v48z"/>
+  </g>
+  <path d="M152 84v44M208 84v44M264 84v44M152 150v44M208 150v44M134 108h36M190 108h36M246 108h36M134 174h36M190 174h36M152 224v36" stroke="#4a4a4a" stroke-width="2"/>
+  <circle cx="276" cy="184" r="3" stroke="#4a4a4a" stroke-width="2.4"/>
+  <!-- stoop and rail -->
+  <path d="M234 214h60v16h8v16h8v16h8v16h-92v-16h8z" fill="#fff" stroke="#4a4a4a" stroke-width="3"/>
+  <path d="M234 230h60M226 246h84M226 262h92" stroke="#4a4a4a" stroke-width="2.4"/>
+  <path d="M236 196l-18 56v26M292 196l34 56v26" stroke="#4a4a4a" stroke-width="3"/>
+  <!-- tree -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M66 278v-60"/>
+    <path d="M66 222q-34 2-34-28 0-20 16-24-2-30 20-30t20 30q16 6 14 24-2 28-36 28z"/>
+    <path d="M66 204l-12-14M66 192l12-14"/>
+  </g>
+  <path d="M248 140l-6-8M264 136v-10M280 140l6-8" stroke="#ff0083" stroke-width="2.4"/>
+  <path d="M8 278h384" stroke="#cfcfcf" stroke-width="3"/>
+</svg>

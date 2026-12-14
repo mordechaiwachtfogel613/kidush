@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- faint bookshelves -->
+  <g stroke="#e4e4e4" stroke-width="2">
+    <path d="M196 196V40h150v156" fill="#fafafa"/>
+    <path d="M196 90h150M196 140h150"/>
+    <path d="M208 90V54h10v36M222 90V60h12v30M238 90V50h9v40M251 90V58h11v32M290 90l12-34 10 4-12 32M318 90V56h13v34M210 140v-32h12v32M227 140v-38h9v38M272 140v-34h11v34M287 140v-40h9v40M300 140v-30h13v30M212 190v-36h9v36M225 190v-30h13v30M320 190v-38h10v38"/>
+    <path d="M40 70q4-14 20-12 6-14 22-10 16 2 16 16 10 0 12 6z" stroke="none" fill="#f2f2f2"/>
+  </g>
+  <!-- chair -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M166 200V112q0-16 34-16t34 16v88"/>
+    <path d="M184 114v84M200 110v88M216 114v84"/>
+  </g>
+  <!-- table -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M52 212v68h12v-68M336 212v68h12v-68"/>
+    <path d="M34 196h332v16H34z"/>
+  </g>
+  <path d="M66 214h268v10H66z" fill="#efefef"/>
+  <!-- lamp -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M60 196q2-10 24-10t24 10z"/>
+    <path d="M84 186L66 138l32-40"/>
+    <path d="M90 92l20-16q22 4 30 30l-36 14z"/>
+    <circle cx="66" cy="138" r="5"/>
+  </g>
+  <path d="M122 126l4 14M140 118l10 10M106 132l-4 12" stroke="#ff0083" stroke-width="2.4"/>
+  <!-- open book -->
+  <path d="M130 196q34-14 70 0 36-14 70 0z" fill="#efefef" stroke="#4a4a4a" stroke-width="3"/>
+  <path d="M136 188l-4-46q34-12 68 6 34-18 68-6l-4 46q-30-10-64 4-34-14-64-4z" fill="#fff" stroke="#4a4a4a" stroke-width="3"/>
+  <path d="M200 148v44" stroke="#4a4a4a" stroke-width="2.4"/>
+  <path d="M146 154q20-5 40 4M147 165q20-5 40 4M148 176q18-4 38 4M214 158q20-9 40-4M214 169q20-9 39-4M214 180q18-8 38-4" stroke="#d6d6d6" stroke-width="3"/>
+  <!-- cup of tea -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M298 164h30v22q0 10-10 10h-10q-10 0-10-10zM328 170q14 0 12 10-2 8-12 8"/>
+  </g>
+  <path d="M308 154q-6-8 0-16M320 154q-6-8 0-16" stroke="#cfcfcf" stroke-width="2.4"/>
+  <path d="M8 282h30M80 282h240M362 282h30" stroke="#cfcfcf" stroke-width="3"/>
+</svg>

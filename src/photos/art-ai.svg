@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- faint backdrop -->
+  <g stroke="#e4e4e4" stroke-width="2">
+    <circle cx="200" cy="132" r="112" fill="#fafafa"/>
+    <path d="M52 70h34v22H64l-8 8v-8h-4zM330 176h38v24h-6v8l-9-8h-23z"/>
+    <path d="M320 66q4-12 18-10 6-10 18-7 12 3 12 13 8 0 10 4zM22 180q4-12 18-10 6-10 18-7 12 3 12 13z" stroke="none" fill="#f2f2f2"/>
+  </g>
+  <!-- whiteboard on an easel -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M112 224l-22 56M288 224l22 56M200 224v36"/>
+    <path d="M82 48h236v176H82z"/>
+    <path d="M74 224h252v12H74z"/>
+    <path d="M188 40h24v8h-24z"/>
+  </g>
+  <path d="M94 60h212v8H94z" fill="#efefef"/>
+  <!-- head in profile with connected points -->
+  <path d="M164 208v-28q-30-18-30-55 0-45 50-47 46-1 52 40l17 29q3 6-4 7l-12 2v20q0 15-19 14l-14-1v19" fill="#fff" stroke="#4a4a4a" stroke-width="3"/>
+  <path d="M164 118l24-22 26 17-6 30-30 6-14-31M188 96l20 47M164 118l50-5M178 149l36-36" stroke="#cfcfcf" stroke-width="2.4"/>
+  <g stroke="#4a4a4a" stroke-width="2.4" fill="#fff">
+    <circle cx="164" cy="118" r="6"/><circle cx="214" cy="113" r="6"/><circle cx="208" cy="143" r="6"/><circle cx="178" cy="149" r="6"/>
+  </g>
+  <circle cx="188" cy="96" r="7" fill="#ffd3e8" stroke="#ff0083" stroke-width="2.4"/>
+  <path d="M188 82v-8M176 86l-6-6M200 86l6-6" stroke="#ff0083" stroke-width="2.4"/>
+  <!-- marker and closed book on the ledge -->
+  <g stroke="#4a4a4a" stroke-width="3" fill="#fff">
+    <path d="M96 224v-8h34v8zM130 220h8"/>
+    <path d="M248 224v-12h54v12zM254 212v-10h42v10"/>
+  </g>
+  <path d="M8 282h72M100 282h200M320 282h72" stroke="#cfcfcf" stroke-width="3"/>
+</svg>
