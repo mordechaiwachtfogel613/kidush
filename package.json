@@ -1,0 +1,1 @@
+{"name":"kidush","private":true,"scripts":{"build":"esbuild src/main.tsx --bundle --outfile=dist/main.js --alias:@instinct/files=./instinct-files.tsx --loader:.svg=dataurl --loader:.png=dataurl \"--define:process.env.NODE_ENV=\\\"production\\\"\"","start":"node serve.js"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1","esbuild":"0.24.0"}}
