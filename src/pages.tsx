@@ -60,8 +60,8 @@ export function Home({ paused, onPause }: { paused: boolean, onPause: () => void
             <p className="kid-label">Soulful Depth. Intellectual Clarity.</p>
             <h2>Real Questions. Unfiltered Wisdom.</h2>
             <p className="kid-lead">Young adults today aren't looking for clichés or superficial answers. Rooted in the spiritual legacy of Ribnitz, Kiddush brings together two distinct worlds: the raw, authentic Chasidic depth of Rabbi Sholom Landau and the cutting-edge intersection of AI, psychology, and Torah led by Mordechai Wachtfogel.</p>
-            <p className="kid-lead">Whether you are a student searching for genuine meaning or an organization looking to inspire your community, Kiddush creates spaces where ancient Kabbalistic truth meets modern human psychology.</p>
-            <Scene k="scene-worlds" className="kx-reveal" label="Drawing: an open sefer, ancient Kabbalistic truth, with Rabbi Sholom Landau, joined to a laptop showing a mind, modern human psychology, with Mordechai Wachtfogel." />
+            <p className="kid-lead">Whether you are a student searching for genuine meaning or an organization looking to inspire your community, Kiddush creates spaces where ancient Jewish truth meets modern human psychology.</p>
+            <Scene k="scene-worlds" className="kx-reveal" label="Drawing: an open sefer, ancient Jewish truth, with Rabbi Sholom Landau, joined to a laptop showing a mind, modern human psychology, with Mordechai Wachtfogel." />
         </section>
 
         <section className="kid-sec kid-gray">

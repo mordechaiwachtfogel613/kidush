@@ -338,7 +338,7 @@ function worlds() {
   s += S(590, 320, 1.25, laptop);
   s += P('M330 196Q410 120 486 196', 'none', PINK, 3, ' stroke-dasharray="1 9"') + P('M410 140v-14M398 146l-8-8M422 146l8-8', 'none', PINK, 3);
   s += floorLine(40, 780, 322);
-  s += label(40, 62, 'ancient Kabbalistic truth') + arrow(170, 82, 200, 120, 220, 170);
+  s += label(40, 62, 'ancient Jewish truth') + arrow(170, 82, 200, 120, 220, 170);
   s += label(780, 62, 'modern human psychology', 'end') + arrow(660, 82, 640, 116, 610, 150);
   s += label(250, 372, 'Rabbi Sholom Landau', 'middle', 32) + label(590, 372, 'Mordechai Wachtfogel', 'middle', 32);
   return svg(820, 400, s);

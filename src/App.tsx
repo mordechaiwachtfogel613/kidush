@@ -28,7 +28,7 @@ export function App() {
         const target = page !== 'register' && part ? document.getElementById(part) : null;
         if (target) target.scrollIntoView(); else scrollTo(0, 0);
         const label = page === 'register' ? 'Register / Partner' : NAV.find(n => n[0] === page)?.[1];
-        document.title = !label || label === 'Home' ? 'Kiddush — Chasidic Wisdom. Modern Self-Discovery.' : label + ' — Kiddush';
+        document.title = !label || label === 'Home' ? 'Kiddush — Jewish Wisdom. Modern Self-Discovery.' : label + ' — Kiddush';
     }, [page, part]);
 
     useEffect(() => {
@@ -78,7 +78,7 @@ export function App() {
                 <div><h2>Contact</h2><p>Williamsburg, Brooklyn, NY</p></div>
             </div>
             <div className="kid-foot-end">
-                <p className="kid-footer-tag">Kiddush — Chasidic Wisdom. Modern Self-Discovery.</p>
+                <p className="kid-footer-tag">Kiddush — Jewish Wisdom. Modern Self-Discovery.</p>
                 <p>Based in Williamsburg, Brooklyn. Operating under the spiritual heritage of Ribnitz.</p>
                 <p>© 2026 Kiddush. All rights reserved.</p>
             </div>

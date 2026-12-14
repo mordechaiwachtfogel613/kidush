@@ -31,7 +31,7 @@ export function Hero() {
         </div></div>
         <div className="kid-hero-copy">
             <p className="kid-label">Shabbatons · Classes · Self-Discovery</p>
-            <h1 id="kid-title">Where Chasidic Wisdom Meets Modern Self-Discovery.</h1>
+            <h1 id="kid-title">Where Jewish Wisdom Meets Modern Self-Discovery.</h1>
             <p className="kid-hero-sub">Soulful, intellectually driven Shabbatons, weekly classes, and personal growth experiences in Brooklyn for young Jewish adults and turnkey programming for partner organizations nationwide.</p>
             <div className="kid-actions">
                 <a className="kid-btn" href="#/register/shabbaton">Join the Inaugural Shabbaton</a>
